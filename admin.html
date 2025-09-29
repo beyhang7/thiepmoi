@@ -7,43 +7,31 @@
   <link rel="stylesheet" href="admin.css">
 </head>
 <body>
-
-
-  
-  <!-- Form nhập thông tin khách mời -->
   <div class="info-form" id="infoForm">
-    <h2>Nhập thông tin</h2>
+    <h2>Nhập thông tin khách mời</h2>
 
-    <!-- Dòng 1: Nhập họ tên -->
     <input type="text" id="guestName" placeholder="Nhập tên của bạn" required>
 
-    <!-- Dòng 2: Quan hệ với cô dâu chú rể -->
     <div class="form-group">
-      <p class="label">Chọn mối quan hệ với Cô dâu/Chú rể</p>
-      <div class="radio-group">
-        <label><input type="radio" name="relation" value="Bạn"><span>Bạn</span></label>
-        <label><input type="radio" name="relation" value="Anh"><span>Anh</span></label>
-        <label><input type="radio" name="relation" value="Chị"><span>Chị</span></label>
-        <label><input type="radio" name="relation" value="Em"><span>Em</span></label>
-        <label><input type="radio" name="relation" value="Chú"><span>Chú</span></label>
-        <label><input type="radio" name="relation" value="Cô"><span>Cô</span></label>
-        <label><input type="radio" name="relation" value="Cậu"><span>Cậu</span></label>
-        <label><input type="radio" name="relation" value="Gì"><span>Gì</span></label>
-      </div>
+      <p class="label">Mối quan hệ với Cô dâu/Chú rể</p>
+      <label><input type="radio" name="relation" value="Bạn"> Bạn</label>
+      <label><input type="radio" name="relation" value="Anh"> Anh</label>
+      <label><input type="radio" name="relation" value="Chị"> Chị</label>
+      <label><input type="radio" name="relation" value="Em"> Em</label>
+      <label><input type="radio" name="relation" value="Chú"> Chú</label>
+      <label><input type="radio" name="relation" value="Cô"> Cô</label>
+      <label><input type="radio" name="relation" value="Cậu"> Cậu</label>
+      <label><input type="radio" name="relation" value="Gì"> Gì</label>
     </div>
 
-    <!-- Dòng 3: Quan hệ cá nhân -->
     <div class="form-group">
       <p class="label">Bạn có gì chưa?</p>
-      <div class="radio-group">
-        <label><input type="radio" name="partner" value=" + Vợ"><span>Vợ</span></label>
-        <label><input type="radio" name="partner" value=" + Chồng"><span>Chồng</span></label>
-        <label><input type="radio" name="partner" value=" + Người yêu"><span>Người yêu</span></label>
-        <label><input type="radio" name="partner" value=""><span>Chưa có gì</span></label>
-      </div>
+      <label><input type="radio" name="partner" value=" + Vợ"> Vợ</label>
+      <label><input type="radio" name="partner" value=" + Chồng"> Chồng</label>
+      <label><input type="radio" name="partner" value=" + Người yêu"> Người yêu</label>
+      <label><input type="radio" name="partner" value=""> Chưa có gì</label>
     </div>
 
-    <!-- Nút xác nhận -->
     <button id="confirmBtn">Xác nhận</button>
   </div>
 

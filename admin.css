@@ -1,178 +1,104 @@
-/* ===== Reset cơ bản ===== */
+/* admin.css */
+
+/* Reset cơ bản */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Segoe UI", sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Nền toàn trang */
 body {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  min-height: 100vh;
+  background: #f4f6f8;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 30px;
-  color: #333;
+  height: 100vh;
 }
 
-/* Khung form */
+/* Container form */
 .info-form {
-  background: #fff;
-  padding: 35px 45px;
-  border-radius: 20px;
-  width: 440px;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
-  animation: fadeIn 0.6s ease;
-  border: 1px solid #eee;
-  position: relative;
-  overflow: hidden;
-}
-
-/* Hiệu ứng viền gradient nhẹ */
-.info-form::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: conic-gradient(from 180deg at 50% 50%, #667eea, #764ba2, #a18cd1, #667eea);
-  animation: rotate 8s linear infinite;
-  z-index: 0;
-  opacity: 0.08;
-}
-.info-form * {
-  position: relative;
-  z-index: 1;
-}
-
-@keyframes rotate {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-
-.info-form h2 {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 400px;
+  max-width: 90%;
   text-align: center;
-  margin-bottom: 25px;
-  color: #333;
-  font-size: 1.8rem;
-  font-weight: 700;
-  letter-spacing: 1px;
 }
 
-/* Ô nhập */
+/* Tiêu đề */
+.info-form h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Input text */
 .info-form input[type="text"] {
   width: 100%;
-  padding: 14px 16px;
-  margin-bottom: 22px;
-  border: 1px solid #ddd;
-  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
   font-size: 1rem;
-  transition: all 0.3s ease;
+  transition: border-color 0.3s;
 }
 
 .info-form input[type="text"]:focus {
-  border-color: #667eea;
-  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+  border-color: #6c63ff;
   outline: none;
 }
 
-/* Nhóm chọn */
+/* Nhóm radio */
 .form-group {
-  margin-bottom: 22px;
+  margin-bottom: 20px;
+  text-align: left;
 }
 
-.label {
-  font-size: 1rem;
+.form-group .label {
   font-weight: 600;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   display: block;
-  color: #444;
+  color: #555;
 }
 
-.radio-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.radio-group label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.9rem;
-  background: #f5f6fa;
-  padding: 8px 14px;
-  border-radius: 10px;
+.form-group label {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 0.95rem;
   cursor: pointer;
-  transition: all 0.3s;
-  border: 1px solid transparent;
 }
 
-.radio-group label:hover {
-  background: #eef0fb;
-  border-color: #667eea;
-}
-
-.radio-group input {
-  accent-color: #667eea;
+.form-group input[type="radio"] {
+  margin-right: 5px;
+  accent-color: #6c63ff; /* màu cho radio */
 }
 
 /* Nút xác nhận */
 #confirmBtn {
-  width: 100%;
-  padding: 14px;
+  background-color: #6c63ff;
+  color: #fff;
   border: none;
-  border-radius: 10px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
-  font-size: 1.05rem;
-  font-weight: bold;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
   cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  transition: background 0.3s, transform 0.2s;
 }
 
 #confirmBtn:hover {
-  background: linear-gradient(135deg, #5563d6, #5d3e91);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+  background-color: #574fd6;
+  transform: scale(1.05);
 }
 
-/* Link box */
-.link-box {
-  margin-top: 25px;
-  padding: 18px;
-  border: 2px dashed #667eea;
-  background: #fdfdff;
-  text-align: center;
-  border-radius: 12px;
-  animation: fadeIn 0.5s ease;
-}
-
-.link-box p {
-  font-weight: 600;
-  margin-bottom: 8px;
-  color: #444;
-}
-
-.link-box a {
-  display: block;
-  margin-top: 5px;
-  color: #667eea;
-  font-weight: bold;
-  text-decoration: none;
-  word-break: break-all;
-}
-
-.link-box a:hover {
-  text-decoration: underline;
-}
-
-/* Hiệu ứng */
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+/* Responsive */
+@media (max-width: 480px) {
+  .info-form {
+    padding: 25px 20px;
+  }
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+  }
 }
