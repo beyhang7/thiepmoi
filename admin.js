@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const partnerVal = partner ? partner.value : "";
 
       // Mã hóa dữ liệu đưa vào URL
-      const url = `../index.html?name=${encodeURIComponent(name)}&relation=${encodeURIComponent(relationVal)}&partner=${encodeURIComponent(partnerVal)}`;
+      const url = `WEDDING/index.html?name=${encodeURIComponent(name)}&relation=${encodeURIComponent(relationVal)}&partner=${encodeURIComponent(partnerVal)}`;
 
       // Hiển thị link mời cho người dùng copy
       const linkBox = document.createElement("div");
